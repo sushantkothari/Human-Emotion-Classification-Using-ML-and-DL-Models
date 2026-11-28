@@ -54,7 +54,7 @@ The project is divided into the following steps:
 ### Construction
 The construction of the project focuses on creating a modular and extensible workflow:
 
-1. Data Handling: Includes loading, cleaning, and preparing text data for model training.
+1. Data Handling: Involves loading, cleaning, and preprocessing text data for model training.
 2. Model Implementation:
    - Machine Learning Models: Includes Multinomial Naive Bayes, Logistic Regression, Random Forest, Support Vector Machine, and AdaBoost.
    - Deep Learning Model: An LSTM-based network architecture is implemented for sequential text data.
