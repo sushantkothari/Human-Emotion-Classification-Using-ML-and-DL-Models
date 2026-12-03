@@ -20,7 +20,7 @@ The project is divided into the following steps:
    - Importing and loading the dataset into the environment.
 
 3. Exploratory Data Analysis (EDA)
-   - Analyzing the distribution of emotions and the characteristics of the text data.
+   - Examining the distribution of emotions and the key characteristics of the text data.
 
 4. Data Preprocessing
    - Encoding emotions into numerical values.
