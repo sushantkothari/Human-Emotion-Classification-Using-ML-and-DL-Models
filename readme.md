@@ -59,7 +59,7 @@ The construction of the project focuses on creating a modular and extensible wor
    - Machine Learning Models: Includes Multinomial Naive Bayes, Logistic Regression, Random Forest, Support Vector Machine, and AdaBoost.
    - Deep Learning Model: An LSTM-based network architecture is implemented for sequential text data.
 3. Evaluation Framework: Consists of metrics such as accuracy, precision, recall, and F1-score.
-4. Prediction Pipeline: Allows users to input new text data and get emotion predictions using the best-performing model.
+4. Prediction Pipeline: Enables users to enter new text and receive emotion predictions from the best-performing model.
 
 ---
 
