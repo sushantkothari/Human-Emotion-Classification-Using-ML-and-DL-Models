@@ -162,7 +162,7 @@ The deep learning model significantly outperformed the machine learning models, 
 ---
 
 ## Contributing
-Contributions are welcome! Please fork the repository and create a pull request with your proposed changes.
+Contributions are welcome! Fork the repository and submit a pull request with your improvements or suggested changes.
 
 ---
 
